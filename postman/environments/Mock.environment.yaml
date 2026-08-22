@@ -1,0 +1,8 @@
+name: Mock
+values:
+  - key: baseUrl
+    value: 'https://5c8f87a4-70a0-405a-b22e-04942cf69616.mock.pstmn.io'
+  - key: adminUsername
+    value: admin
+  - key: adminPassword
+    value: '1234'

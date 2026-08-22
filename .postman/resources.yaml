@@ -1,0 +1,13 @@
+workspace:
+  id: 340254e9-63e9-4063-900b-1d0fab01bf2a
+resourceNameMappings:
+  specs:
+    - ../postman/specs/PostFinanceCo API.yaml: PostFinanceCo API.yaml
+cloudResources:
+  collections:
+    ../postman/collections/PostFinanceCo API: 57311783-ea01f462-0027-4629-95ba-9d2dfeffb170
+  environments:
+    ../postman/environments/Local Dev.environment.yaml: 57311783-7de787ea-c4fb-45f6-b3eb-8011df6f4369
+    ../postman/environments/Mock.environment.yaml: 57311783-65744fe2-e2a7-40e5-9a90-456955ec3c2c
+  specs:
+    ../postman/specs/PostFinanceCo API.yaml: f9b304a0-2139-4d17-9075-a58cc236f701
